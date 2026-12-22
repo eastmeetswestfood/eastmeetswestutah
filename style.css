@@ -72,3 +72,5 @@ footer .bao{width:min(60vw,250px);margin:0 auto 10px}.thanks{font:700 1.9rem/1.2
 @media(max-width:620px){h3 .en{font-size:1.2rem}h3 .zh{font-size:1.25rem}.dish{border-radius:20px;padding-bottom:16px}.dish img{margin-bottom:12px}.dish h3,.dish p{padding:0 12px}.dish p{font-size:1rem;line-height:1.35}
 .rgrid{grid-template-columns:1fr}.cups{grid-template-columns:1fr 1fr}.cups li{border-radius:20px}.cups div{padding:12px;min-height:0}.cups .en{font-size:1.15rem}nav{gap:0}nav a{padding:14px 7px 11px;font-size:1rem}nav .home{padding:0 4px}nav .home svg{width:44px}h2 .en{font-size:2.3rem}.steam{margin-inline:auto;width:210px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+.mid .logo{width:min(100%,min(420px,52svh));height:auto;margin:0 0 6px}footer .logo{width:min(80vw,380px);height:auto;margin:0 auto 18px}
+@media(max-width:900px){.mid .logo{width:min(100%,320px)}}
